@@ -202,7 +202,7 @@
           <li>use the equations of motion (SUVAT) to solve problems involving uniformly accelerated motion</li>
           <li>describe motion with uniform and non-uniform acceleration</li>
           <li>solve problems on projectiles launched horizontally or at an angle, by resolving the motion into horizontal and vertical components</li>
-          <li>describe qualitatively how fluid (air) resistance changes a projectile's trajectory, time of flight, velocity, acceleration, range and terminal speed</li>
+          <li>describe qualitatively how fluid (air) resistance changes a projectile's trajectory, time of flight, velocity, acceleration, and range</li>
         </ul>
       </div>
       <div class="name-box">
@@ -215,7 +215,7 @@
       <h2>1. Position, distance and displacement</h2>
       <p>To describe exactly where an object is, we need to state its <strong>position</strong> — its location compared with some fixed reference point. As an object moves, its position changes, and there are two different ways to describe how far it has moved: distance and displacement.</p>
 
-      <div class="keybox"><strong>Key idea.</strong> Distance is the total length of the path travelled, whichever way the object turns along the way. Displacement is the straight-line distance from the starting point to the finishing point, measured in a stated direction.</div>
+      <div class="keybox"><strong>Key idea.</strong> Distance is the total length of the path travelled, whichever way the object turns along the way. Displacement is the change in position: the straight-line distance from the starting point to the finishing point, measured in a stated direction.</div>
 
       <figure>
         <svg viewBox="0 0 480 220" width="480" height="220" xmlns="http://www.w3.org/2000/svg">
@@ -274,12 +274,12 @@
       <h2>2. Speed and velocity</h2>
       <p><strong>Velocity</strong> is the rate of change of position — in other words, how quickly (and in which direction) an object's displacement is changing. <strong>Speed</strong> is calculated in exactly the same way but tells us only how quickly distance is being covered, with no direction attached.</p>
 
-      <div class="eqn">speed, v = distance travelled &divide; time taken</div>
-      <div class="eqn">velocity, v = displacement &divide; time taken = &Delta;s &divide; &Delta;t &nbsp; (SI unit: m s<sup>&minus;1</sup>)</div>
+      <div class="eqn">average speed = distance travelled &divide; time taken</div>
+      <div class="eqn">average velocity = displacement &divide; time taken = &Delta;s &divide; &Delta;t &nbsp; (SI unit: m s<sup>&minus;1</sup>)</div>
 
       <div class="keybox"><strong>Key idea.</strong> Speed is a scalar (size only); velocity is a vector (size and direction). Both are measured in the same SI unit, metres per second (m s<sup>&minus;1</sup>), and are given the same symbol, <em>v</em>, which can cause confusion — so it is best to be clear in words which one you mean.</div>
 
-      <div class="keyword"><b>Instantaneous</b> value: the value of a quantity at one particular moment — for example, the speed shown on a car's speedometer right now. <b>Average</b> value: the overall value calculated over an interval of time — for example, total distance divided by total time for an entire journey. An instantaneous value can be measured over a very short time interval (for example, using a light gate), during which the speed is assumed not to change.</div>
+      <div class="keyword"><b>Instantaneous</b> value: the value of a quantity at one particular moment — for example, the speed shown on a car's speedometer right now. <b>Average</b> value: the overall value calculated over an interval of time — for example, total distance divided by total time for an entire journey. An instantaneous value can be measured over a very short time interval (for example, using a light gate), during which the speed is assumed not to change. On a displacement&ndash;time graph, the instantaneous velocity is the gradient of the tangent at that moment (Section 4).</div>
 
       <div class="example">
         <span class="tag">Worked example 2.1</span>
@@ -317,13 +317,13 @@
     <!-- ================= SECTION 3 ================= -->
     <section class="topic" id="s3">
       <h2>3. Acceleration</h2>
-      <p><strong>Acceleration</strong> is the rate of change of velocity. Any change in speed, direction, or both, counts as an acceleration — so an object slowing down, speeding up, or simply turning a corner at constant speed is all accelerating.</p>
+      <p><strong>Acceleration</strong> is the rate of change of velocity. Any change in speed, direction, or both, counts as an acceleration — so an object slowing down, speeding up, or simply turning a corner at constant speed is accelerating in every case.</p>
 
       <div class="eqn">acceleration, a = &Delta;v &divide; &Delta;t = (v &minus; u) &divide; t &nbsp; (SI unit: m s<sup>&minus;2</sup>)</div>
 
       <div class="keybox"><strong>Key idea.</strong> Here <em>u</em> is the velocity at the start of the time interval being considered, and <em>v</em> is the velocity at the end of it — they are not necessarily the very beginning and end of the whole motion. In everyday speech, a reducing speed is often called a <strong>deceleration</strong>.</div>
 
-      <div class="stretch-box"><span class="tag">Worth remembering</span><strong>Watch the sign.</strong> A negative acceleration does not always mean an object is slowing down — it depends entirely on which direction has been chosen as positive. If an object's displacement and velocity are both negative (it is moving in the negative direction), a negative acceleration actually means it is <em>speeding up</em>, because its velocity is becoming more negative.</div>
+      <div class="stretch-box"><span class="tag">Worth remembering</span><strong>Watch the sign.</strong> A negative acceleration does not always mean an object is slowing down — it depends entirely on which direction has been chosen as positive. If an object's velocity is negative (it is moving in the negative direction), a negative acceleration means it is <em>speeding up</em>, because its velocity is becoming more negative. Where the object is (its displacement) makes no difference: only the signs of the velocity and the acceleration matter.</div>
 
       <p>An acceleration can be <strong>uniform</strong> (constant — the velocity changes by equal amounts in equal times) or <strong>non-uniform</strong> (changing — the rate at which the velocity changes is itself varying). A car pulling away from traffic lights, for example, rarely has a perfectly uniform acceleration: as its speed builds up, resistive forces increase and the driving force available often falls, so the acceleration itself tends to decrease.</p>
 
@@ -341,7 +341,7 @@
         <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
         <button class="reveal-btn no-print" onclick="toggleAnswer('q7')">Show answer</button>
         <div class="answer-panel" id="q7">a = (v &minus; u) &divide; t = (0 &minus; 5.0) &divide; 2.5<br>
-        The negative sign shows that the acceleration is in the opposite direction to the cyclist's velocity — that is, it is a deceleration, slowing him down.</div>
+        Taking his direction of travel as positive, the negative sign shows that the acceleration is in the opposite direction to his velocity — so he is slowing down.</div>
       </div>
 
       <div class="question">
@@ -422,10 +422,12 @@
             <div class="sim-btns">
               <button id="graphPlay">Play</button>
               <button class="alt" id="graphReset">Reset</button>
+              <button class="alt" id="graphMode">Show s&ndash;t graph</button>
             </div>
           </div>
         </div>
-        <figcaption>Fig. 4.2 The dot moves along the track according to s = ut + &frac12;at&sup2;, while its velocity v = u + at is traced out live on the graph below.</figcaption>
+        <p class="sim-print-note">Interactive simulation — open the online version of this workbook to use it.</p>
+        <figcaption>Fig. 4.2 The dot moves along the track according to s = ut + &frac12;at&sup2;, while its velocity v = u + at is traced out live on the graph below. Use the button to switch between the velocity&ndash;time and displacement&ndash;time graphs.</figcaption>
       </figure>
 
       <div class="example">
@@ -437,6 +439,24 @@
         area of the second (constant velocity) section = 10.0 &times; 5.0<br>
         total displacement = (area of first section) + (area of second section)</p>
       </div>
+
+      <h3>Non-uniform acceleration on a graph</h3>
+      <p>When the acceleration changes, the velocity&ndash;time graph is curved. The same two rules still apply: the gradient of the tangent at any moment gives the instantaneous acceleration, and the area under the graph gives the displacement. Because the acceleration is not constant, the SUVAT equations cannot be used; instead, the area is estimated by counting squares.</p>
+      <figure class="wide">
+        <svg viewBox="0 0 480 300" width="480" height="300" xmlns="http://www.w3.org/2000/svg">
+          <defs><marker id="ax43" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#5b6b78"/></marker></defs>
+          <polygon points="212.0,260 212.0,61.3 215.8,60.4 219.6,59.7 223.4,58.9 227.2,58.3 231.0,57.6 234.8,57.1 238.6,56.5 242.4,56.0 246.2,55.5 250.0,55.1 253.8,54.7 257.6,54.3 261.4,54.0 265.2,53.6 269.0,53.3 272.8,53.0 276.6,52.8 280.4,52.5 284.2,52.3 288.0,52.1 291.8,51.9 295.6,51.7 299.4,51.5 303.2,51.3 307.0,51.2 310.8,51.1 314.6,50.9 318.4,50.8 322.2,50.7 326.0,50.6 329.8,50.5 333.6,50.4 337.4,50.3 341.2,50.2 345.0,50.2 348.8,50.1 352.6,50.0 356.4,50.0 360.2,49.9 364.0,49.9 364.0,260" fill="#dff1e5" stroke="none"/>
+          <line x1="98" y1="40" x2="98" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="136" y1="40" x2="136" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="174" y1="40" x2="174" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="212" y1="40" x2="212" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="250" y1="40" x2="250" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="288" y1="40" x2="288" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="326" y1="40" x2="326" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="364" y1="40" x2="364" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="402" y1="40" x2="402" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="440" y1="40" x2="440" y2="260" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="241.7" x2="440" y2="241.7" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="223.3" x2="440" y2="223.3" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="205.0" x2="440" y2="205.0" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="186.7" x2="440" y2="186.7" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="168.3" x2="440" y2="168.3" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="150.0" x2="440" y2="150.0" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="131.7" x2="440" y2="131.7" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="113.3" x2="440" y2="113.3" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="95.0" x2="440" y2="95.0" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="76.7" x2="440" y2="76.7" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="58.3" x2="440" y2="58.3" stroke="#cfd9e2" stroke-width="1"/><line x1="60" y1="40.0" x2="440" y2="40.0" stroke="#cfd9e2" stroke-width="1"/>
+          <line x1="60" y1="260" x2="455" y2="260" stroke="#5b6b78" stroke-width="1.5" marker-end="url(#ax43)"/>
+          <line x1="60" y1="260" x2="60" y2="22" stroke="#5b6b78" stroke-width="1.5" marker-end="url(#ax43)"/>
+          <path d="M60.0,260.0 L63.8,245.5 L67.6,231.9 L71.4,219.3 L75.2,207.6 L79.0,196.7 L82.8,186.5 L86.6,177.0 L90.4,168.2 L94.2,160.0 L98.0,152.4 L101.8,145.3 L105.6,138.6 L109.4,132.5 L113.2,126.7 L117.0,121.4 L120.8,116.4 L124.6,111.8 L128.4,107.5 L132.2,103.4 L136.0,99.7 L139.8,96.2 L143.6,93.0 L147.4,89.9 L151.2,87.1 L155.0,84.5 L158.8,82.1 L162.6,79.8 L166.4,77.7 L170.2,75.7 L174.0,73.9 L177.8,72.2 L181.6,70.6 L185.4,69.1 L189.2,67.8 L193.0,66.5 L196.8,65.3 L200.6,64.2 L204.4,63.1 L208.2,62.2 L212.0,61.3 L215.8,60.4 L219.6,59.7 L223.4,58.9 L227.2,58.3 L231.0,57.6 L234.8,57.1 L238.6,56.5 L242.4,56.0 L246.2,55.5 L250.0,55.1 L253.8,54.7 L257.6,54.3 L261.4,54.0 L265.2,53.6 L269.0,53.3 L272.8,53.0 L276.6,52.8 L280.4,52.5 L284.2,52.3 L288.0,52.1 L291.8,51.9 L295.6,51.7 L299.4,51.5 L303.2,51.3 L307.0,51.2 L310.8,51.1 L314.6,50.9 L318.4,50.8 L322.2,50.7 L326.0,50.6 L329.8,50.5 L333.6,50.4 L337.4,50.3 L341.2,50.2 L345.0,50.2 L348.8,50.1 L352.6,50.0 L356.4,50.0 L360.2,49.9 L364.0,49.9 L367.8,49.8 L371.6,49.8 L375.4,49.7 L379.2,49.7 L383.0,49.7 L386.8,49.6 L390.6,49.6 L394.4,49.6 L398.2,49.5 L402.0,49.5 L405.8,49.5 L409.6,49.5 L413.4,49.4 L417.2,49.4 L421.0,49.4 L424.8,49.4 L428.6,49.4 L432.4,49.4 L436.2,49.3 L440.0,49.3" fill="none" stroke="#0e7c86" stroke-width="3"/>
+          <text x="60" y="276" font-size="12" fill="#3a4753" text-anchor="middle">0</text><text x="136" y="276" font-size="12" fill="#3a4753" text-anchor="middle">2</text><text x="212" y="276" font-size="12" fill="#3a4753" text-anchor="middle">4</text><text x="288" y="276" font-size="12" fill="#3a4753" text-anchor="middle">6</text><text x="364" y="276" font-size="12" fill="#3a4753" text-anchor="middle">8</text><text x="440" y="276" font-size="12" fill="#3a4753" text-anchor="middle">10</text><text x="52" y="264.0" font-size="12" fill="#3a4753" text-anchor="end">0</text><text x="52" y="227.3" font-size="12" fill="#3a4753" text-anchor="end">2</text><text x="52" y="190.7" font-size="12" fill="#3a4753" text-anchor="end">4</text><text x="52" y="154.0" font-size="12" fill="#3a4753" text-anchor="end">6</text><text x="52" y="117.3" font-size="12" fill="#3a4753" text-anchor="end">8</text><text x="52" y="80.7" font-size="12" fill="#3a4753" text-anchor="end">10</text><text x="52" y="44.0" font-size="12" fill="#3a4753" text-anchor="end">12</text>
+          <text x="440" y="292" font-size="13" fill="#1f2933" text-anchor="end">t / s</text>
+          <text x="66" y="18" font-size="13" fill="#1f2933">v / m s<tspan baseline-shift="super" font-size="9">&minus;1</tspan></text>
+          <text x="288" y="160" font-size="12.5" fill="#3f7a52" text-anchor="middle">area from 4 s to 8 s</text>
+        </svg>
+        <figcaption>Fig. 4.3 A sprinter's velocity&ndash;time graph. Each grid square is 1 s &times; 1 m s<sup>&minus;1</sup>, so each square represents 1 m of displacement. The shaded area is her displacement between t = 4 s and t = 8 s.</figcaption>
+      </figure>
 
       <h3>Check your understanding</h3>
 
@@ -461,6 +481,23 @@
         <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
         <button class="reveal-btn no-print" onclick="toggleAnswer('q12')">Show answer</button>
         <div class="answer-panel" id="q12">The velocity&ndash;time graph should be a straight line starting at v = 0 and sloping upwards, since the acceleration is constant (uniform). The gradient of the line is constant and equal to 2.0 m s<sup>&minus;2</sup>, matching the acceleration you set — this is exactly what "the gradient of a velocity&ndash;time graph equals the acceleration" means in practice.</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">13</span><strong>Set u = &minus;6.0 m s<sup>&minus;1</sup> and a = +2.0 m s<sup>&minus;2</sup> in the motion grapher. Predict when the particle stops and turns round, and where it is then. Run the simulation to check (use the button to switch to the displacement&ndash;time graph).</strong>
+        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q13')">Show answer</button>
+        <div class="answer-panel" id="q13">0 = &minus;6 + 2t, so t = 3.0 s; s = &minus;6 &times; 3 + &frac12; &times; 2 &times; 3&sup2; = &minus;9.0 m. It then moves in the positive direction, speeding up.</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">14</span><strong>Figure 4.3 shows how a sprinter's velocity changes during a race. (a) Describe how the sprinter's acceleration changes. (b) Draw a tangent to estimate her acceleration at t = 1.0 s. (c) Estimate her displacement between t = 4 s and t = 8 s. (d) Explain why the SUVAT equations cannot be used here.</strong>
+        <textarea class="answer-lines" rows="6" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q14')">Show answer</button>
+        <div class="answer-panel" id="q14">(a) It decreases towards zero (the gradient gets less steep).<br>
+        (b) &asymp; 4.0 m s<sup>&minus;2</sup><br>
+        (c) Count squares: &asymp; 45 m<br>
+        (d) The acceleration is not constant.</div>
       </div>
     </section>
 
@@ -498,33 +535,33 @@
       <h3>Check your understanding</h3>
 
       <div class="question">
-        <span class="qnum">13</span><strong>A skier starts from rest and accelerates uniformly down a slope at 1.8 m s<sup>&minus;2</sup>. Calculate her speed after she has travelled 40 m.</strong>
+        <span class="qnum">15</span><strong>A skier starts from rest and accelerates uniformly down a slope at 1.8 m s<sup>&minus;2</sup>. Calculate her speed after she has travelled 40 m.</strong>
         <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q13')">Show answer</button>
-        <div class="answer-panel" id="q13">v&sup2; = u&sup2; + 2as = 0&sup2; + (2 &times; 1.8 &times; 40)<br>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q15')">Show answer</button>
+        <div class="answer-panel" id="q15">v&sup2; = u&sup2; + 2as = 0&sup2; + (2 &times; 1.8 &times; 40)<br>
         v = &radic;(that value)</div>
       </div>
 
       <div class="question">
-        <span class="qnum">14</span><strong>A train travelling at 32 m s<sup>&minus;1</sup> brakes and decelerates uniformly, stopping after 320 m. Calculate its deceleration.</strong>
+        <span class="qnum">16</span><strong>A train travelling at 32 m s<sup>&minus;1</sup> brakes and decelerates uniformly, stopping after 320 m. Calculate its deceleration.</strong>
         <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q14')">Show answer</button>
-        <div class="answer-panel" id="q14">v&sup2; = u&sup2; + 2as, rearranged: a = (v&sup2; &minus; u&sup2;) &divide; 2s = (0&sup2; &minus; 32&sup2;) &divide; (2 &times; 320)<br>
-        (the negative answer confirms this is a deceleration)</div>
-      </div>
-
-      <div class="question">
-        <span class="qnum">15</span><strong>A ball rolling along a smooth horizontal table decelerates uniformly from 1.2 m s<sup>&minus;1</sup> to 0.4 m s<sup>&minus;1</sup> over a distance of 2.0 m. Calculate the time this takes.</strong>
-        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q15')">Show answer</button>
-        <div class="answer-panel" id="q15">s = &frac12;(u + v)t, rearranged: t = 2s &divide; (u + v) = (2 &times; 2.0) &divide; (1.2 + 0.4)</div>
-      </div>
-
-      <div class="question">
-        <span class="qnum">16</span><strong>A particle moving in a straight line has an initial velocity of 5.0 m s<sup>&minus;1</sup> and a constant acceleration of &minus;1.25 m s<sup>&minus;2</sup>. Calculate how far it travels before it (momentarily) comes to rest, and explain what happens to the particle after this point.</strong>
-        <textarea class="answer-lines" rows="5" placeholder="Type your answer here…"></textarea>
         <button class="reveal-btn no-print" onclick="toggleAnswer('q16')">Show answer</button>
-        <div class="answer-panel" id="q16">v&sup2; = u&sup2; + 2as, with v = 0 at the moment it comes to rest, rearranged: s = &minus;u&sup2; &divide; 2a = &minus;(5.0&sup2;) &divide; (2 &times; [&minus;1.25])<br>
+        <div class="answer-panel" id="q16">v&sup2; = u&sup2; + 2as, rearranged: a = (v&sup2; &minus; u&sup2;) &divide; 2s = (0&sup2; &minus; 32&sup2;) &divide; (2 &times; 320)<br>
+        a = &minus;1.6 m s<sup>&minus;2</sup>, so the deceleration is 1.6 m s<sup>&minus;2</sup>.</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">17</span><strong>A ball rolling along a level carpet decelerates uniformly from 1.2 m s<sup>&minus;1</sup> to 0.4 m s<sup>&minus;1</sup> over a distance of 2.0 m. Calculate the time this takes.</strong>
+        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q17')">Show answer</button>
+        <div class="answer-panel" id="q17">s = &frac12;(u + v)t, rearranged: t = 2s &divide; (u + v) = (2 &times; 2.0) &divide; (1.2 + 0.4)</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">18</span><strong>A particle moving in a straight line has an initial velocity of 5.0 m s<sup>&minus;1</sup> and a constant acceleration of &minus;1.25 m s<sup>&minus;2</sup>. Calculate how far it travels before it (momentarily) comes to rest, and explain what happens to the particle after this point.</strong>
+        <textarea class="answer-lines" rows="5" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q18')">Show answer</button>
+        <div class="answer-panel" id="q18">v&sup2; = u&sup2; + 2as, with v = 0 at the moment it comes to rest, rearranged: s = &minus;u&sup2; &divide; 2a = &minus;(5.0&sup2;) &divide; (2 &times; [&minus;1.25])<br>
         After this instant, since the acceleration is still &minus;1.25 m s<sup>&minus;2</sup> and is unchanged, the particle will begin to speed up again but now moving in the negative direction — that is, it reverses and travels back the way it came.</div>
       </div>
     </section>
@@ -534,7 +571,7 @@
       <h2>6. Vertical motion under gravity</h2>
       <p>All of the SUVAT equations apply just as well to an object moving vertically, provided we treat the pull of gravity as a constant, uniform acceleration. Close to the Earth's surface, and ignoring air resistance, every object falls with the same acceleration, <strong>g = 9.8 m s<sup>&minus;2</sup></strong>. Motion through the air under gravity alone, with no air resistance, is called <strong>free fall</strong>.</p>
 
-      <div class="keybox"><strong>Key idea: choose and label a positive direction and stick to it.</strong> Because displacement, velocity and acceleration are all vectors, you must decide which direction is positive before you start a problem — usually "upwards is positive". With this choice, the acceleration due to gravity is always <em>negative</em> (g = &minus;9.8 m s<sup>&minus;2</sup>), because gravity always pulls downwards — whatever direction the object happens to be moving in at that instant. An object moving upwards is decelerating; the same object, once it starts falling, is accelerating (its velocity becomes ever more negative).</div>
+      <div class="keybox"><strong>Key idea: choose and label a positive direction and stick to it.</strong> Because displacement, velocity and acceleration are all vectors, you must decide which direction is positive before you start a problem — usually "upwards is positive". With this choice, the acceleration is always <em>negative</em>, a = &minus;g = &minus;9.8 m s<sup>&minus;2</sup>, because gravity always pulls downwards — whatever direction the object happens to be moving in at that instant. On the way up the object slows down; on the way down it speeds up. Its acceleration is the same, 9.8 m s<sup>&minus;2</sup> downwards, the whole time, including at the very top.</div>
 
       <div class="example">
         <span class="tag">Worked example 6.1</span>
@@ -547,25 +584,25 @@
       <h3>Check your understanding</h3>
 
       <div class="question">
-        <span class="qnum">17</span><strong>A ball is thrown vertically upwards with a speed of 14 m s<sup>&minus;1</sup>. Taking upwards as positive (so g = &minus;9.8 m s<sup>&minus;2</sup>), calculate the maximum height it reaches.</strong>
-        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q17')">Show answer</button>
-        <div class="answer-panel" id="q17">At maximum height, v = 0. v&sup2; = u&sup2; + 2as, rearranged: s = &minus;u&sup2; &divide; 2a = &minus;(14&sup2;) &divide; (2 &times; [&minus;9.8])</div>
-      </div>
-
-      <div class="question">
-        <span class="qnum">18</span><strong>For the same ball as in Question 17, calculate the total time it is in the air before it returns to the point from which it was released.</strong>
-        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q18')">Show answer</button>
-        <div class="answer-panel" id="q18">When it returns to the starting point, s = 0. Using v = u + at with v = &minus;14 (the ball returns with the same speed, now moving downwards): &minus;14 = 14 + (&minus;9.8)t, rearranged: t = (14 &minus; [&minus;14]) &divide; 9.8 = 28 &divide; 9.8<br>
-        (Use the exact value from your working, not a rounded one, if you calculated this a different way.)</div>
-      </div>
-
-      <div class="question">
-        <span class="qnum">19</span><strong>A ball is thrown vertically upwards. State the value of its velocity and the value of its acceleration at the very top of its flight, explaining why these are not both zero.</strong>
+        <span class="qnum">19</span><strong>A ball is thrown vertically upwards with a speed of 14 m s<sup>&minus;1</sup>. Taking upwards as positive (so a = &minus;9.8 m s<sup>&minus;2</sup>), calculate the maximum height it reaches.</strong>
         <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
         <button class="reveal-btn no-print" onclick="toggleAnswer('q19')">Show answer</button>
-        <div class="answer-panel" id="q19">At the top of its flight, the ball's velocity is momentarily zero (it has stopped moving upwards but has not yet started moving downwards). However, its acceleration is still 9.8 m s<sup>&minus;2</sup> downwards at that instant, because gravity is still acting on it — gravity does not switch off just because the velocity happens to be zero. This is exactly why the ball does not stay at the top: the acceleration immediately starts to pull its velocity negative again, and it falls.</div>
+        <div class="answer-panel" id="q19">At maximum height, v = 0. v&sup2; = u&sup2; + 2as, rearranged: s = &minus;u&sup2; &divide; 2a = &minus;(14&sup2;) &divide; (2 &times; [&minus;9.8])</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">20</span><strong>For the same ball as in Question 19, calculate the total time it is in the air before it returns to the point from which it was released.</strong>
+        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q20')">Show answer</button>
+        <div class="answer-panel" id="q20">When it returns to the starting point, s = 0. Using v = u + at with v = &minus;14 (the ball returns with the same speed, now moving downwards): &minus;14 = 14 + (&minus;9.8)t, rearranged: t = (14 &minus; [&minus;14]) &divide; 9.8 = 28 &divide; 9.8<br>
+        Alternatively, use s = ut + &frac12;at&sup2; with s = 0: 0 = 14t &minus; 4.9t&sup2;, so t = 0 (the launch) or t = 14 &divide; 4.9 = 2.9 s.</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">21</span><strong>A ball is thrown vertically upwards. State the value of its velocity and the value of its acceleration at the very top of its flight, explaining why these are not both zero.</strong>
+        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q21')">Show answer</button>
+        <div class="answer-panel" id="q21">At the top of its flight, the ball's velocity is momentarily zero (it has stopped moving upwards but has not yet started moving downwards). However, its acceleration is still 9.8 m s<sup>&minus;2</sup> downwards at that instant, because gravity is still acting on it — gravity does not switch off just because the velocity happens to be zero. This is exactly why the ball does not stay at the top: the acceleration immediately starts to pull its velocity negative again, and it falls.</div>
       </div>
     </section>
 
@@ -576,7 +613,7 @@
 
       <p>A projectile moves in two dimensions at once, but because gravity only acts vertically, we can treat the horizontal motion and the vertical motion completely separately, applying the SUVAT equations to each in turn.</p>
 
-      <div class="keybox"><strong>Key idea.</strong> Horizontally, there is no acceleration (assuming no air resistance), so the horizontal velocity stays constant throughout the flight. Vertically, the acceleration is g downwards, exactly as for an object in free fall. The horizontal and vertical components of a projectile's motion are independent of one another — what happens in one direction does not affect the other.</div>
+      <div class="keybox"><strong>Key idea.</strong> Horizontally, there is no acceleration (assuming no air resistance), so the horizontal velocity stays constant throughout the flight. Vertically, the acceleration is g downwards, exactly as for an object in free fall. When air resistance is negligible, the horizontal and vertical components of a projectile's motion are independent of one another — what happens in one direction does not affect the other. (Section 8 shows how air resistance changes this.)</div>
 
       <p>If a projectile is launched with an initial speed <em>u</em> at an angle &theta; above the horizontal, its initial velocity must be resolved into horizontal and vertical components before you can apply SUVAT to each direction separately.</p>
 
@@ -615,7 +652,7 @@
       </div>
 
       <h3>Live simulation: projectile motion</h3>
-      <p>Choose a launch speed and angle, then press Launch to fire the projectile (no air resistance). The time of flight, range and maximum height update automatically as you move the sliders.</p>
+      <p>Choose a launch speed and angle, then press Launch to fire the projectile (no air resistance). The time of flight, range and maximum height update automatically as you move the sliders. The scale is set by the launch speed, so paths for different angles at the same speed can be compared: earlier launches at that speed stay on screen as faint traces. Changing the speed clears them.</p>
       <figure class="wide">
         <div class="sim-wrap">
           <div class="sim-canvas-box"><canvas id="projCanvas" width="460" height="300"></canvas></div>
@@ -630,32 +667,45 @@
             </div>
           </div>
         </div>
+        <p class="sim-print-note">Interactive simulation — open the online version of this workbook to use it.</p>
         <figcaption>Fig. 7.2 A projectile launched with no air resistance follows a parabolic trajectory.</figcaption>
       </figure>
 
       <h3>Check your understanding</h3>
 
       <div class="question">
-        <span class="qnum">20</span><strong>A ball rolls off a table 0.90 m high with a horizontal speed of 2.4 m s<sup>&minus;1</sup>. Ignoring air resistance, calculate (a) the time it takes to reach the floor, and (b) the horizontal distance from the table at which it lands.</strong>
+        <span class="qnum">22</span><strong>A ball rolls off a table 0.90 m high with a horizontal speed of 2.4 m s<sup>&minus;1</sup>. Ignoring air resistance, calculate (a) the time it takes to reach the floor, (b) the horizontal distance from the table at which it lands, and (c) the ball's velocity as it reaches the floor.</strong>
         <textarea class="answer-lines" rows="5" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q20')">Show answer</button>
-        <div class="answer-panel" id="q20">(a) vertical motion, downwards positive, u = 0: s = ut + &frac12;at&sup2;: 0.90 = 0 + (&frac12; &times; 9.8 &times; t&sup2;), rearranged: t = &radic;(0.90 &divide; [&frac12; &times; 9.8])<br>
-        (b) horizontal distance = 2.4 &times; (your value of t from part (a))</div>
-      </div>
-
-      <div class="question">
-        <span class="qnum">21</span><strong>A footballer kicks a ball with a speed of 18 m s<sup>&minus;1</sup> at 40&deg; above the horizontal. Calculate the vertical and horizontal components of its initial velocity.</strong>
-        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q21')">Show answer</button>
-        <div class="answer-panel" id="q21">u<sub>V</sub> = u sin&theta; = 18 &times; sin 40&deg;<br>
-        u<sub>H</sub> = u cos&theta; = 18 &times; cos 40&deg;</div>
-      </div>
-
-      <div class="question">
-        <span class="qnum">22</span><strong>Explain why, in the absence of air resistance, the horizontal component of a projectile's velocity stays constant during its flight, while the vertical component does not.</strong>
-        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
         <button class="reveal-btn no-print" onclick="toggleAnswer('q22')">Show answer</button>
-        <div class="answer-panel" id="q22">With no air resistance, the only force acting on the projectile is gravity, and gravity acts entirely vertically (downwards). There is no horizontal force, so there is no horizontal acceleration, which means the horizontal component of velocity does not change. Vertically, however, gravity provides a constant downward acceleration, so the vertical component of velocity is continually changing — decreasing as the projectile rises, reaching zero at the top, then increasing (downwards) as it falls.</div>
+        <div class="answer-panel" id="q22">(a) vertical motion, downwards positive, u = 0: s = ut + &frac12;at&sup2;: 0.90 = 0 + (&frac12; &times; 9.8 &times; t&sup2;), rearranged: t = &radic;(0.90 &divide; [&frac12; &times; 9.8])<br>
+        (b) horizontal distance = 2.4 &times; (your value of t from part (a))<br>
+        (c) v<sub>V</sub> = 9.8 &times; 0.43 = 4.2 m s<sup>&minus;1</sup> downwards; v<sub>H</sub> = 2.4 m s<sup>&minus;1</sup>. Speed = &radic;(2.4&sup2; + 4.2&sup2;) = 4.8 m s<sup>&minus;1</sup>, at tan<sup>&minus;1</sup>(4.2 &divide; 2.4) = 60&deg; below the horizontal.</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">23</span><strong>A footballer kicks a ball with a speed of 18 m s<sup>&minus;1</sup> at 40&deg; above the horizontal. (a) Calculate the vertical and horizontal components of its initial velocity. The ball lands on level ground. Calculate (b) its time of flight, (c) its maximum height and (d) its range. (e) State its velocity at the highest point.</strong>
+        <textarea class="answer-lines" rows="7" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q23')">Show answer</button>
+        <div class="answer-panel" id="q23">(a) u<sub>V</sub> = u sin&theta; = 18 &times; sin 40&deg;<br>
+        u<sub>H</sub> = u cos&theta; = 18 &times; cos 40&deg;<br>
+        (b) 0 = 11.6t &minus; 4.9t&sup2;, so t = 2.4 s<br>
+        (c) 0 = 11.6&sup2; &minus; 2 &times; 9.8 &times; h, so h = 6.8 m<br>
+        (d) 13.8 &times; 2.36 = 33 m<br>
+        (e) 13.8 m s<sup>&minus;1</sup> horizontally: the vertical component is zero at the top, but the horizontal component is not.</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">24</span><strong>Explain why, in the absence of air resistance, the horizontal component of a projectile's velocity stays constant during its flight, while the vertical component does not.</strong>
+        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q24')">Show answer</button>
+        <div class="answer-panel" id="q24">With no air resistance, the only force acting on the projectile is gravity, and gravity acts entirely vertically (downwards). There is no horizontal force, so there is no horizontal acceleration, which means the horizontal component of velocity does not change. Vertically, however, gravity provides a constant downward acceleration, so the vertical component of velocity is continually changing — decreasing as the projectile rises, reaching zero at the top, then increasing (downwards) as it falls.</div>
+      </div>
+
+      <div class="question">
+        <span class="qnum">25</span><strong>Keep the launch speed at 20 m s<sup>&minus;1</sup> in the projectile simulator. Find two launch angles that give the same range. Which angle gives the greatest range?</strong>
+        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q25')">Show answer</button>
+        <div class="answer-panel" id="q25">Any pair of angles adding to 90&deg; (for example 30&deg; and 60&deg;: 35 m). 45&deg; gives the greatest range (41 m) when there is no air resistance.</div>
       </div>
     </section>
 
@@ -664,15 +714,9 @@
       <h2>8. Fluid resistance and projectiles</h2>
       <p>So far we have ignored air resistance completely. In reality, any object moving through air experiences a resistive force opposing its motion, sometimes called <strong>drag</strong>. Because gases and liquids can both flow, forces like this are described generally as <strong>fluid resistance</strong>. This section looks — qualitatively, without calculation — at how fluid resistance changes the motion of a projectile.</p>
 
-      <div class="keyword"><b>Terminal speed:</b> the maximum, constant speed reached by an object falling through a fluid, once the fluid resistance acting on it has increased enough to balance the pulling force of gravity — at this point the resultant force, and so the acceleration, has fallen to zero.</div>
+      <p>Because drag always opposes the motion, the projectile's acceleration is no longer just g: while it rises, drag adds to gravity; while it falls, drag opposes gravity.</p>
 
-      <p>Because drag always opposes the direction of motion, its effect on a projectile's vertical acceleration is different depending on whether the object is rising or falling:</p>
-      <div class="keybox">
-        While the projectile is still <strong>rising</strong>, drag acts downwards — the same direction as gravity — so the object decelerates <em>faster</em> than g.<br>
-        While the projectile is <strong>falling</strong>, drag acts upwards — opposing gravity — so the object accelerates <em>more slowly</em> than g, and may eventually reach terminal speed if it falls far enough.
-      </div>
-
-      <p>Because the horizontal velocity is no longer constant either (drag reduces it steadily throughout the flight), the whole trajectory changes shape.</p>
+      <p>Because drag also reduces the horizontal velocity steadily throughout the flight, the whole trajectory changes shape.</p>
 
       <div class="keybox"><strong>Key idea.</strong> Fluid resistance reduces the range of a projectile, and its trajectory is no longer a symmetrical parabola — it becomes steeper on the way down than on the way up, because the projectile has lost horizontal speed by the time it starts to fall. Fluid resistance also generally reduces the time of flight compared with the no-resistance case.</div>
 
@@ -691,7 +735,7 @@
       </figure>
 
       <h3>Explore the simulation</h3>
-      <p>This simulation lets you fire different objects and switch air resistance on or off. First, launch an object with air resistance off and note the range. Then launch the same object, at the same speed and angle, with air resistance switched on, and compare the range, the shape of the path, and how the horizontal speed changes during flight.</p>
+      <p>Open the Lab screen, where you can switch air resistance on and off and choose the object. First, launch an object with air resistance off and note the range. Then launch the same object, at the same speed and angle, with air resistance switched on, and compare the range, the shape of the path, and how the horizontal speed changes during flight.</p>
       <div class="sim-embed">
         <p class="instructions">Try comparing a dense, heavy object (for example a cannonball) with a light, large one (for example a tennis ball) — which one is affected more by air resistance, and why?</p>
         <iframe class="sim-frame" src="https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_en.html" loading="lazy" title="PhET Projectile Motion simulation"></iframe>
@@ -702,24 +746,17 @@
       <h3>Check your understanding</h3>
 
       <div class="question">
-        <span class="qnum">23</span><strong>Explain why a projectile's trajectory affected by air resistance is not a symmetrical parabola.</strong>
+        <span class="qnum">26</span><strong>Explain why a projectile's trajectory affected by air resistance is not a symmetrical parabola.</strong>
         <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q23')">Show answer</button>
-        <div class="answer-panel" id="q23">Without air resistance, the horizontal velocity stays constant throughout, which is what makes the parabola symmetrical about its highest point. With air resistance, drag steadily reduces the horizontal velocity throughout the flight, so the projectile covers less horizontal distance on the way down than it did on the way up in the same amount of time. This makes the descending part of the path steeper and shorter than the ascending part, so the curve is no longer symmetrical.</div>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q26')">Show answer</button>
+        <div class="answer-panel" id="q26">Without air resistance, the horizontal velocity stays constant throughout, which is what makes the parabola symmetrical about its highest point. With air resistance, drag steadily reduces the horizontal velocity throughout the flight, so the projectile covers less horizontal distance on the way down than it did on the way up in the same amount of time. This makes the descending part of the path steeper and shorter than the ascending part, so the curve is no longer symmetrical.</div>
       </div>
 
       <div class="question">
-        <span class="qnum">24</span><strong>A skydiver jumps from a high-altitude balloon. Describe how her vertical acceleration changes from the moment she jumps until she reaches terminal speed.</strong>
-        <textarea class="answer-lines" rows="4" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q24')">Show answer</button>
-        <div class="answer-panel" id="q24">At the instant she jumps, her speed is zero, so there is no air resistance yet, and her acceleration is close to g (9.8 m s<sup>&minus;2</sup>) downwards. As she speeds up, the air resistance acting on her increases, which reduces her acceleration below g. As her speed keeps increasing, the air resistance keeps growing, so her acceleration keeps falling — until the air resistance becomes equal in size to her weight. At that point the resultant force on her is zero, so her acceleration becomes zero, and she continues falling at a constant terminal speed.</div>
-      </div>
-
-      <div class="question">
-        <span class="qnum">25</span><strong>Using the simulation above, compare the range of a projectile launched at 45&deg; with and without air resistance switched on (keeping the launch speed and angle the same in both cases). State what you notice, and suggest one reason why real thrown or fired objects do not travel as far as the idealised equations of motion from Section 7 would predict.</strong>
+        <span class="qnum">27</span><strong>Using the simulation above, compare the range of a projectile launched at 45&deg; with and without air resistance switched on (keeping the launch speed and angle the same in both cases). State what you notice, and suggest one reason why real thrown or fired objects do not travel as far as the idealised equations of motion from Section 7 would predict.</strong>
         <textarea class="answer-lines" rows="5" placeholder="Type your answer here…"></textarea>
-        <button class="reveal-btn no-print" onclick="toggleAnswer('q25')">Show answer</button>
-        <div class="answer-panel" id="q25">You should notice that the range with air resistance switched on is smaller than the range without it, for the same launch speed and angle. This is because the equations used in Section 7 assume there is no fluid resistance at all, whereas real projectiles moving through real air always experience some drag, which removes energy from the projectile and steadily reduces its horizontal velocity throughout the flight — so it lands closer to the launch point than the "ideal", air-resistance-free calculation predicts.</div>
+        <button class="reveal-btn no-print" onclick="toggleAnswer('q27')">Show answer</button>
+        <div class="answer-panel" id="q27">You should notice that the range with air resistance switched on is smaller than the range without it, for the same launch speed and angle. This is because the equations used in Section 7 assume there is no fluid resistance at all, whereas real projectiles moving through real air always experience some drag, which removes energy from the projectile and steadily reduces its horizontal velocity throughout the flight — so it lands closer to the launch point than the "ideal", air-resistance-free calculation predicts. The light, large object (the tennis ball) is affected much more. For the same speed, drag depends on size and shape, not on mass, so for a light object the drag is a much bigger fraction of its weight. (You will meet the forces in A.2.)</div>
       </div>
     </section>
 
@@ -729,7 +766,9 @@
       <dl class="glossary">
         <dt>Position</dt><dd>The location of an object compared with a fixed reference point.</dd>
         <dt>Distance</dt><dd>The total length of a specified path travelled, with no regard to direction. A scalar quantity.</dd>
-        <dt>Displacement</dt><dd>The straight-line distance from a fixed reference point to an object's position, in a stated direction. A vector quantity.</dd>
+        <dt>Displacement</dt><dd>The change in position: the straight-line distance from the start point to the end point, in a stated direction. A vector quantity.</dd>
+        <dt>Scalar</dt><dd>A quantity with magnitude only.</dd>
+        <dt>Vector</dt><dd>A quantity with magnitude and direction.</dd>
         <dt>Speed</dt><dd>Distance travelled divided by time taken. A scalar quantity.</dd>
         <dt>Velocity</dt><dd>The rate of change of position; displacement divided by time taken. A vector quantity.</dd>
         <dt>Acceleration</dt><dd>The rate of change of velocity. "Deceleration" is sometimes used to describe a negative acceleration, but the term is unnecessary.</dd>
@@ -737,6 +776,7 @@
         <dt>Equations of motion (SUVAT)</dt><dd>The four equations linking displacement, initial velocity, final velocity, acceleration and time, used to solve problems with uniformly accelerated motion.</dd>
         <dt>Free fall</dt><dd>Motion through the air under the effect of gravity alone, with no air resistance.</dd>
         <dt>Acceleration of free fall, g</dt><dd>The acceleration of an object falling freely near the Earth's surface; g = 9.8 m s<sup>&minus;2</sup>.</dd>
+        <dt>Projectile</dt><dd>An object moving through the air after launch, under gravity and (if significant) fluid resistance only.</dd>
         <dt>Trajectory</dt><dd>The path followed by a projectile.</dd>
         <dt>Range</dt><dd>The horizontal distance travelled by a projectile before it lands.</dd>
         <dt>Fluid resistance / drag</dt><dd>A resistive force that opposes the motion of an object through a gas or liquid.</dd>
@@ -1003,12 +1043,14 @@ document.addEventListener('DOMContentLoaded', function(){
   const readout = document.getElementById('graphReadout');
   const playBtn = document.getElementById('graphPlay');
   const resetBtn = document.getElementById('graphReset');
+  const modeBtn = document.getElementById('graphMode');
 
   let u = parseFloat(uSlider.value);
   let a = parseFloat(aSlider.value);
   let t = 0;
   let running = false;
   let lastTS = null;
+  let mode = 'v';           /* 'v' = velocity-time graph, 's' = displacement-time graph */
   const TMAX = 10;
 
   /* track: displacement range -50..50 m maps to canvas x 50..410 */
@@ -1018,29 +1060,39 @@ document.addEventListener('DOMContentLoaded', function(){
     return Math.max(50, Math.min(410, x));
   }
 
-  /* v-t graph: t 0..10 s maps to x 60..430; v axis rescales to fit u and the final velocity */
+  /* graph: t 0..10 s maps to x 60..430; the vertical axis rescales to fit the motion */
   const gx0 = 60, gx1 = 430, gy0 = 116, gy1 = 284, gyMid = 200;
-  const NICE_V_STEPS = [4, 6, 8, 10, 12, 16, 20, 24, 30, 40, 50, 60];
-  let vMax = 12;
-  function computeVMax(){
-    const raw = Math.max(Math.abs(u), Math.abs(u + a * TMAX));
-    for(const n of NICE_V_STEPS){ if(raw * 1.15 <= n) return n; }
-    return NICE_V_STEPS[NICE_V_STEPS.length - 1];
+  const NICE_STEPS = [4, 6, 8, 10, 12, 16, 20, 24, 30, 40, 50, 60, 80, 100, 150, 200, 250, 300, 400];
+  let yMax = 12;
+  function sAt(tt){ return u * tt + 0.5 * a * tt * tt; }
+  function vAt(tt){ return u + a * tt; }
+  function valAt(tt){ return mode === 'v' ? vAt(tt) : sAt(tt); }
+  function computeYMax(){
+    let raw;
+    if(mode === 'v'){
+      raw = Math.max(Math.abs(u), Math.abs(u + a * TMAX));
+    } else {
+      raw = Math.abs(sAt(TMAX));
+      if(a !== 0){
+        const tTurn = -u / a;
+        if(tTurn > 0 && tTurn < TMAX) raw = Math.max(raw, Math.abs(sAt(tTurn)));
+      }
+    }
+    raw = Math.max(raw, 1);
+    for(const n of NICE_STEPS){ if(raw * 1.15 <= n) return n; }
+    return NICE_STEPS[NICE_STEPS.length - 1];
   }
   function graphX(tt){ return gx0 + (tt / TMAX) * (gx1 - gx0); }
-  function graphY(v){
+  function graphY(y){
     const halfH = (gy1 - gy0) / 2;
-    const y = gyMid - v * (halfH / vMax);
-    return Math.max(gy0, Math.min(gy1, y));
+    const py = gyMid - y * (halfH / yMax);
+    return Math.max(gy0, Math.min(gy1, py));
   }
-
-  function currentS(){ return u * t + 0.5 * a * t * t; }
-  function currentV(){ return u + a * t; }
 
   function updateReadout(){
     readout.innerHTML = 't = ' + t.toFixed(1) + ' s<br>' +
-      's = ' + currentS().toFixed(1) + ' m<br>' +
-      'v = ' + currentV().toFixed(1) + ' m s⁻¹';
+      's = ' + sAt(t).toFixed(1) + ' m<br>' +
+      'v = ' + vAt(t).toFixed(1) + ' m s⁻¹';
   }
 
   function drawTrack(){
@@ -1050,7 +1102,6 @@ document.addEventListener('DOMContentLoaded', function(){
     ctx.moveTo(50, trackY);
     ctx.lineTo(410, trackY);
     ctx.stroke();
-    /* centre tick */
     ctx.strokeStyle = '#5b7691';
     ctx.lineWidth = 1.5;
     ctx.beginPath();
@@ -1066,15 +1117,22 @@ document.addEventListener('DOMContentLoaded', function(){
     ctx.textAlign = 'center';
     ctx.fillText('0', 230, trackY + 22);
 
-    const dotX = trackX(currentS());
+    const s = sAt(t);
     ctx.fillStyle = '#d98324';
     ctx.beginPath();
-    ctx.arc(dotX, trackY, 7, 0, Math.PI * 2);
+    ctx.arc(trackX(s), trackY, 7, 0, Math.PI * 2);
     ctx.fill();
+
+    /* warn when the particle has left the visible track */
+    if(Math.abs(s) > 50){
+      ctx.fillStyle = '#f2b36b';
+      ctx.font = 'bold 12px sans-serif';
+      if(s > 50){ ctx.textAlign = 'right'; ctx.fillText('off the track →', 410, trackY - 16); }
+      else { ctx.textAlign = 'left'; ctx.fillText('← off the track', 50, trackY - 16); }
+    }
   }
 
   function drawGraph(){
-    /* gridlines */
     ctx.strokeStyle = 'rgba(255,255,255,0.08)';
     ctx.lineWidth = 1;
     for(let tt = 0; tt <= TMAX; tt += 2){
@@ -1083,14 +1141,13 @@ document.addEventListener('DOMContentLoaded', function(){
       ctx.lineTo(graphX(tt), gy1);
       ctx.stroke();
     }
-    const vTicks = [-vMax, -vMax / 2, 0, vMax / 2, vMax];
-    vTicks.forEach(function(v){
+    const ticks = [-yMax, -yMax / 2, 0, yMax / 2, yMax];
+    ticks.forEach(function(y){
       ctx.beginPath();
-      ctx.moveTo(gx0, graphY(v));
-      ctx.lineTo(gx1, graphY(v));
+      ctx.moveTo(gx0, graphY(y));
+      ctx.lineTo(gx1, graphY(y));
       ctx.stroke();
     });
-    /* axes */
     ctx.strokeStyle = '#dceaf0';
     ctx.lineWidth = 1.5;
     ctx.beginPath();
@@ -1103,29 +1160,32 @@ document.addEventListener('DOMContentLoaded', function(){
     ctx.fillStyle = '#dceaf0';
     ctx.font = '11px sans-serif';
     ctx.textAlign = 'left';
-    ctx.fillText('v (m/s)', gx0, gy0 - 6);
+    ctx.fillText(mode === 'v' ? 'v (m/s)' : 's (m)', gx0, gy0 - 6);
     for(let tt = 0; tt <= TMAX; tt += 2){
       ctx.textAlign = 'center';
       ctx.fillText(String(tt), graphX(tt), gyMid + 16);
     }
     ctx.textAlign = 'right';
     ctx.fillText('t (s)', gx1, gyMid + 32);
-    ctx.textAlign = 'right';
-    vTicks.forEach(function(v){
-      ctx.fillText(String(Math.round(v * 10) / 10), gx0 - 6, graphY(v) + 4);
+    ticks.forEach(function(y){
+      ctx.fillText(String(Math.round(y * 10) / 10), gx0 - 6, graphY(y) + 4);
     });
 
-    /* traced line: v(t) is linear, so just draw the segment from (0,u) to (t,v) */
+    /* traced line: v(t) is straight; s(t) is a curve, drawn in small steps */
     ctx.strokeStyle = '#0e7c86';
     ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.moveTo(graphX(0), graphY(u));
-    ctx.lineTo(graphX(t), graphY(currentV()));
+    const steps = Math.max(1, Math.ceil(t * 10));
+    for(let i = 0; i <= steps; i++){
+      const tt = (t * i) / steps;
+      const x = graphX(tt), y = graphY(valAt(tt));
+      if(i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
     ctx.stroke();
 
     ctx.fillStyle = '#d98324';
     ctx.beginPath();
-    ctx.arc(graphX(t), graphY(currentV()), 5, 0, Math.PI * 2);
+    ctx.arc(graphX(t), graphY(valAt(t)), 5, 0, Math.PI * 2);
     ctx.fill();
   }
 
@@ -1139,7 +1199,7 @@ document.addEventListener('DOMContentLoaded', function(){
     t = 0;
     running = false;
     lastTS = null;
-    vMax = computeVMax();
+    yMax = computeYMax();
     playBtn.textContent = 'Play';
     updateReadout();
     draw();
@@ -1184,6 +1244,12 @@ document.addEventListener('DOMContentLoaded', function(){
     }
   });
   resetBtn.addEventListener('click', reset);
+  modeBtn.addEventListener('click', function(){
+    mode = (mode === 'v') ? 's' : 'v';
+    modeBtn.textContent = (mode === 'v') ? 'Show s–t graph' : 'Show v–t graph';
+    yMax = computeYMax();
+    draw();
+  });
 
   reset();
 })();
@@ -1207,27 +1273,26 @@ document.addEventListener('DOMContentLoaded', function(){
   let t = 0;
   let running = false;
   let lastTS = null;
+  let trails = [];          /* angles already launched at the current speed */
 
   const groundY = 260;
   const originX = 40;
   const plotW = 400;
-  const plotH = 220;
 
-  function physics(){
-    const theta = angleDeg * Math.PI / 180;
+  function physicsFor(ang){
+    const theta = ang * Math.PI / 180;
     const vx = speed * Math.cos(theta);
     const vy = speed * Math.sin(theta);
     const T = (2 * vy) / g;
-    const R = vx * T;
-    const H = (vy * vy) / (2 * g);
-    return { vx: vx, vy: vy, T: T, R: R, H: H };
+    return { vx: vx, vy: vy, T: T, R: vx * T, H: (vy * vy) / (2 * g) };
   }
+  function physics(){ return physicsFor(angleDeg); }
 
-  function scaleFactor(p){
-    const sx = p.R > 0 ? plotW / p.R : 8;
-    const sy = p.H > 0 ? plotH / p.H : 8;
-    return Math.max(2, Math.min(sx, sy, 12));
-  }
+  /* The scale depends only on the launch speed: the largest possible range at
+     this speed (45°, u²/g) fills the plot width. So every angle at the same
+     speed is drawn to the same scale and can be compared by eye. The highest
+     path (80°) then reaches about 0.49 of the width: it always fits. */
+  function scale(){ return plotW / (speed * speed / g); }
 
   function updateReadout(p){
     readout.innerHTML = 'Time of flight: ' + p.T.toFixed(2) + ' s<br>' +
@@ -1235,9 +1300,22 @@ document.addEventListener('DOMContentLoaded', function(){
       'Max height: ' + p.H.toFixed(1) + ' m';
   }
 
-  function drawScene(p, scale){
+  function tracePath(p, sc){
+    ctx.beginPath();
+    const steps = 60;
+    for(let i = 0; i <= steps; i++){
+      const tt = (p.T * i) / steps;
+      const x = originX + p.vx * tt * sc;
+      const y = groundY - (p.vy * tt - 0.5 * g * tt * tt) * sc;
+      if(i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  }
+
+  function drawScene(){
+    const p = physics();
+    const sc = scale();
     ctx.clearRect(0, 0, canvas.width, canvas.height);
-    /* ground */
     ctx.strokeStyle = '#3a5878';
     ctx.lineWidth = 2.5;
     ctx.beginPath();
@@ -1245,43 +1323,46 @@ document.addEventListener('DOMContentLoaded', function(){
     ctx.lineTo(canvas.width, groundY);
     ctx.stroke();
 
-    /* dashed ideal trajectory preview */
+    /* faint traces of earlier launches at this speed */
+    trails.forEach(function(ang){
+      if(ang === angleDeg) return;
+      const q = physicsFor(ang);
+      ctx.strokeStyle = 'rgba(242,179,107,0.45)';
+      ctx.lineWidth = 1.5;
+      tracePath(q, sc);
+      ctx.fillStyle = 'rgba(242,179,107,0.8)';
+      ctx.font = '10px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(ang + '°', originX + q.vx * (q.T / 2) * sc, groundY - q.H * sc - 5);
+    });
+
+    /* dashed preview of the current path */
     ctx.strokeStyle = 'rgba(220,234,240,0.35)';
     ctx.lineWidth = 2;
     ctx.setLineDash([6, 5]);
-    ctx.beginPath();
-    const steps = 60;
-    for(let i = 0; i <= steps; i++){
-      const tt = (p.T * i) / steps;
-      const x = originX + p.vx * tt * scale;
-      const y = groundY - (p.vy * tt - 0.5 * g * tt * tt) * scale;
-      if(i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-    }
-    ctx.stroke();
+    tracePath(p, sc);
     ctx.setLineDash([]);
 
-    /* launch point */
     ctx.fillStyle = '#d98324';
     ctx.beginPath();
     ctx.arc(originX, groundY, 5, 0, Math.PI * 2);
     ctx.fill();
 
-    /* current projectile position */
     const tc = Math.min(t, p.T);
-    const px = originX + p.vx * tc * scale;
-    const py = groundY - (p.vy * tc - 0.5 * g * tc * tc) * scale;
+    const px = originX + p.vx * tc * sc;
+    const py = groundY - (p.vy * tc - 0.5 * g * tc * tc) * sc;
     ctx.fillStyle = '#0e7c86';
     ctx.beginPath();
     ctx.arc(px, py, 7, 0, Math.PI * 2);
     ctx.fill();
 
-    /* labels, edge-anchored */
     ctx.fillStyle = '#dceaf0';
     ctx.font = '11px sans-serif';
     ctx.textAlign = 'left';
     ctx.fillText('launch', originX, groundY + 18);
     ctx.textAlign = 'right';
     ctx.fillText('range ≈ ' + p.R.toFixed(0) + ' m', canvas.width - 6, groundY + 18);
+    updateReadout(p);
   }
 
   function reset(){
@@ -1289,9 +1370,7 @@ document.addEventListener('DOMContentLoaded', function(){
     running = false;
     lastTS = null;
     launchBtn.textContent = 'Launch';
-    const p = physics();
-    updateReadout(p);
-    drawScene(p, scaleFactor(p));
+    drawScene();
   }
 
   function loop(ts){
@@ -1305,14 +1384,19 @@ document.addEventListener('DOMContentLoaded', function(){
       t = p.T;
       running = false;
       launchBtn.textContent = 'Launch';
+      if(trails.indexOf(angleDeg) === -1){
+        trails.push(angleDeg);
+        if(trails.length > 6) trails.shift();
+      }
     }
-    drawScene(p, scaleFactor(p));
+    drawScene();
     if(running) requestAnimationFrame(loop);
   }
 
   speedSlider.addEventListener('input', function(){
     speed = parseFloat(speedSlider.value);
     speedVal.textContent = speed.toFixed(0);
+    trails = [];
     reset();
   });
   angleSlider.addEventListener('input', function(){
@@ -1333,10 +1417,14 @@ document.addEventListener('DOMContentLoaded', function(){
     launchBtn.textContent = 'Pause';
     requestAnimationFrame(loop);
   });
-  resetBtn.addEventListener('click', reset);
+  resetBtn.addEventListener('click', function(){
+    trails = [];
+    reset();
+  });
 
   reset();
 })();
+
 </script>
 </body>
 </html>
